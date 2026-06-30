@@ -1,0 +1,16 @@
+[{
+"username" : "standard_user",
+"password" : "secret_sauce",
+"productname":"Sauce Labs Bike Light",
+"firstname":"AAA",
+"lastname" : "BBB",
+"zipcode":"35233"
+},
+{
+"username" : "standard_user",
+"password" : "secret_sauce",
+"productname":"Sauce Labs Bolt T-Shirt",
+"firstname":"Lija",
+"lastname" : "John",
+"zipcode":"35233"
+}]
